@@ -23,3 +23,6 @@ config.local.json
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Terminos propios para la prueba de higiene (no se versionan)
+tests/forbidden.local.txt
