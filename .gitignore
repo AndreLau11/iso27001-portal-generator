@@ -1,0 +1,25 @@
+# Salidas locales
+/out/
+/dist/
+/build/
+*.tmp
+*.tmp[0-9]*
+*.lock
+
+# Paquetes de auditoria y resultados de pruebas
+*.zip
+TestResults/
+testResults.xml
+coverage.xml
+
+# Contenido real de cada organizacion: no se versiona aqui (solo examples/acme)
+/content/
+/private/
+config.local.json
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
