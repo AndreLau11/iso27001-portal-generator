@@ -1,0 +1,10 @@
+id,title,type,source,control,owner,opened,due,closed,action
+FND-001,La política de control de acceso no se revisó en el plazo,NC menor,Auditoría interna 2026,A.5.15,Luis Gómez – TI,2026-10-05,2026-11-30,,Revisar y aprobar la nueva versión de POL-002
+FND-002,No hay evidencia de la prueba anual del plan de continuidad,NC mayor,Auditoría interna 2026,A.5.30,Carla Vega – Operaciones,2026-10-05,2026-12-10,,Ejecutar un ejercicio de mesa y registrar el acta
+FND-003,Cobertura de formación en seguridad inferior a la meta,NC menor,Auditoría interna 2026,A.6.3,Marta Ruiz – Recursos Humanos,2026-10-06,2027-01-31,,Completar la formación pendiente del 18 % del personal
+FND-004,Los registros de proveedores nuevos no incluyen evaluación de riesgo,Observación,Auditoría interna 2026,A.5.19,Sofía Herrera – Compras,2026-10-06,2027-02-15,,Agregar la evaluación al formulario de alta
+FND-005,El borrado de datos al dar de baja un servicio es manual,Oportunidad de mejora,Revisión por la dirección,A.8.10,Pablo Núñez – Desarrollo,2026-11-12,2027-03-31,,Automatizar la eliminación con tareas programadas
+FND-006,La lista de accesos privilegiados tenía 2 cuentas sin dueño,NC menor,Revisión trimestral de accesos,A.8.2,Luis Gómez – TI,2026-07-14,2026-08-31,2026-08-20,Asignar dueño y deshabilitar cuentas huérfanas
+FND-007,Una exclusión de la SoA no tiene justificación,Observación,Auditoría interna 2026,A.8.18,Ana Pérez – CISO,2026-10-07,2026-11-15,,Documentar la justificación de A.8.18
+FND-008,Incidente de phishing sin informe de lecciones aprendidas,NC menor,Auditoría de seguimiento,A.5.27,Ana Pérez – CISO,2026-05-04,2026-06-15,2026-06-30,Emitir el informe y actualizar la capacitación
+FND-009,No se probó la restauración de copias en el trimestre,Observación,Auditoría interna 2026,A.8.13,Luis Gómez – TI,2026-10-08,2027-01-15,,Programar la prueba trimestral y guardar evidencia

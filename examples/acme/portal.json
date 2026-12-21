@@ -1,0 +1,7 @@
+{
+  "title": "Portal de cumplimiento ISO/IEC 27001:2022",
+  "organization": "Acme Corp",
+  "scope": "Plataforma de facturación y soporte (datos ficticios de demostración)",
+  "warnDays": 45,
+  "reviewMonths": 12
+}

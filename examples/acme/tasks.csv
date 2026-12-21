@@ -1,0 +1,14 @@
+id,title,owner,due,status,priority,related
+TSK-001,Aprobar la versión 2.2 de la política de control de acceso,Luis Gómez – TI,2026-12-18,pendiente,alta,POL-002
+TSK-002,Ejercicio de mesa del plan de continuidad,Carla Vega – Operaciones,2026-12-28,en curso,alta,PLN-001
+TSK-003,Publicar la guía de trabajo remoto,Marta Ruiz – Recursos Humanos,2027-01-31,en curso,media,GUI-002
+TSK-004,Campaña de formación para el personal pendiente,Marta Ruiz – Recursos Humanos,2027-01-31,pendiente,media,
+TSK-005,Revisión anual de proveedores críticos,Sofía Herrera – Compras,2027-02-15,pendiente,media,PRO-006
+TSK-006,Prueba de restauración trimestral de la base de datos,Luis Gómez – TI,2026-12-24,pendiente,alta,POL-004
+TSK-007,Documentar la justificación de A.8.18 en la SoA,Ana Pérez – CISO,2026-11-15,pendiente,baja,
+TSK-008,Evaluar herramientas de prevención de fugas de datos,Luis Gómez – TI,2027-03-31,bloqueada,baja,
+TSK-009,Actualizar el inventario de activos del cuarto trimestre,Luis Gómez – TI,2026-12-31,pendiente,media,REG-001
+TSK-010,Revisión por la dirección: preparar el informe anual,Ana Pérez – CISO,2027-01-20,en curso,alta,POL-001
+TSK-011,Cerrar los accesos de las cuentas sin dueño,Luis Gómez – TI,2026-08-31,hecha,alta,POL-002
+TSK-012,Entregar el informe de lecciones aprendidas del último incidente,Ana Pérez – CISO,2026-06-30,hecha,media,PRO-002
+TSK-013,Renovar el certificado TLS del portal de clientes,Pablo Núñez – Desarrollo,2026-12-23,pendiente,media,POL-005

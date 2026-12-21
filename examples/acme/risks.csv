@@ -1,0 +1,14 @@
+id,title,asset,threat,probability,impact,residual_probability,residual_impact,treatment,status,owner,controls
+RSK-001,Ransomware en estaciones y servidores,Plataforma de facturación,Un malware cifra los datos y detiene el servicio,4,5,3,4,mitigar,en tratamiento,Ana Pérez – CISO,A.8.7; A.8.13; A.5.29
+RSK-002,Fuga de datos de clientes por acceso indebido,Base de datos principal,Un usuario con permisos excesivos extrae información,3,5,2,4,mitigar,en tratamiento,Luis Gómez – TI,A.5.15; A.8.3; A.8.5; A.8.12
+RSK-003,Phishing con robo de credenciales,Cuentas corporativas,Correo engañoso que captura usuario y contraseña,5,3,3,3,mitigar,en tratamiento,Ana Pérez – CISO,A.6.3; A.8.5; A.8.23
+RSK-004,Indisponibilidad del proveedor de nube,Plataforma de facturación,Una caída regional del proveedor deja el servicio fuera,2,5,2,3,mitigar,abierto,Luis Gómez – TI,A.5.23; A.5.30; A.8.14
+RSK-005,Pérdida o robo de un portátil,Portátiles del personal,Equipo extraviado con información de la empresa,3,3,1,2,mitigar,cerrado,Luis Gómez – TI,A.8.1; A.7.9; A.8.24
+RSK-006,Vulnerabilidades sin corregir en aplicaciones,Plataforma de facturación,Explotación de una librería desactualizada,4,4,3,4,mitigar,en tratamiento,Pablo Núñez – Desarrollo,A.8.8; A.8.32
+RSK-007,Error humano en un cambio de producción,Plataforma de facturación,Un despliegue defectuoso provoca una interrupción,3,4,2,3,mitigar,en tratamiento,Pablo Núñez – Desarrollo,A.8.32; A.8.31
+RSK-008,Proveedor crítico sin cláusulas de seguridad,Servicios de terceros,Incidente en el proveedor sin obligación de notificar,3,3,2,2,mitigar,abierto,Sofía Herrera – Compras,A.5.19; A.5.20; A.5.22
+RSK-009,Acceso físico no autorizado a la sala de comunicaciones,Sala de comunicaciones,Una persona ajena manipula los equipos,2,4,1,3,mitigar,abierto,Carla Vega – Operaciones,A.7.2; A.7.6
+RSK-010,Incumplimiento de normas de protección de datos,Datos personales de clientes,Sanción por tratamiento sin base legal o sin registro,2,5,2,3,mitigar,en tratamiento,Diego Salas – Legal y Cumplimiento,A.5.31; A.5.34
+RSK-011,Copias de seguridad corruptas o no restaurables,Copias de seguridad,Una restauración falla cuando se necesita,3,5,2,3,mitigar,en tratamiento,Luis Gómez – TI,A.8.13; A.5.30
+RSK-012,Pérdida de personal clave,Equipo de desarrollo,Salida simultánea de personas con conocimiento único,4,2,4,2,aceptar,aceptado,Marta Ruiz – Recursos Humanos,A.5.2
+RSK-013,Obsolescencia de equipos de oficina,Equipos de oficina,Hardware sin soporte del fabricante,2,2,2,2,aceptar,aceptado,Carla Vega – Operaciones,A.7.13

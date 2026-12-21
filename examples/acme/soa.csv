@@ -1,0 +1,94 @@
+control,applicable,status,justification,evidence
+A.5.1,si,implementado,Requisito del sistema de gestión y de contratos con clientes,
+A.5.2,si,implementado,Roles definidos en la política y en el organigrama,
+A.5.3,si,parcial,Aplica por riesgo de fraude interno,Matriz de funciones incompatibles en revisión
+A.5.4,si,implementado,La dirección patrocina y revisa el sistema,
+A.5.5,si,implementado,Obligaciones legales de notificación,Lista de contactos con autoridades
+A.5.6,si,implementado,Mantener conocimiento de amenazas del sector,Suscripción a boletines de seguridad
+A.5.7,si,planificado,Reducir el tiempo de reacción ante amenazas nuevas,
+A.5.8,si,parcial,Aplica a los proyectos de desarrollo,Lista de verificación en 60 % de los proyectos
+A.5.9,si,implementado,Base para el análisis de riesgos,
+A.5.10,si,implementado,Evitar usos indebidos de los activos,
+A.5.11,si,implementado,Evitar pérdida de activos al terminar la relación,
+A.5.12,si,implementado,Proteger la información según su valor,
+A.5.13,si,parcial,Etiquetado manual en implementación,Plantillas de documentos con marca de nivel
+A.5.14,si,implementado,Intercambio de datos con clientes y proveedores,
+A.5.15,si,implementado,Riesgo de acceso indebido (RSK-002),
+A.5.16,si,implementado,Cuentas nominales y trazables,
+A.5.17,si,implementado,Riesgo de robo de credenciales (RSK-003),
+A.5.18,si,implementado,Acceso por mínimo privilegio,
+A.5.19,si,implementado,Proveedores con acceso a datos de clientes,
+A.5.20,si,implementado,Acuerdos con proveedores críticos,
+A.5.21,si,parcial,Cadena de suministro de software y nube,Evaluación hecha solo para proveedores críticos
+A.5.22,si,implementado,Seguimiento anual de proveedores,
+A.5.23,si,implementado,La plataforma se ejecuta en la nube,
+A.5.24,si,implementado,Respuesta ordenada a incidentes,
+A.5.25,si,implementado,Clasificación de eventos,
+A.5.26,si,implementado,Respuesta y recuperación,
+A.5.27,si,implementado,Mejora continua tras incidentes,
+A.5.28,si,parcial,Cadena de custodia en consolidación,Registro de evidencias de los últimos 3 incidentes
+A.5.29,si,implementado,Mantener la seguridad durante una crisis,
+A.5.30,si,parcial,Falta ejecutar la prueba anual del plan,
+A.5.31,si,implementado,Requisitos legales y contractuales,Registro de requisitos legales
+A.5.32,si,implementado,Evitar infracciones de licencias,Inventario de licencias de software
+A.5.33,si,implementado,Proteger registros clave del negocio,Regla de retención en el gestor documental
+A.5.34,si,implementado,Datos personales de clientes y personal,Registro de actividades de tratamiento
+A.5.35,si,parcial,Primer ciclo de auditoría independiente en curso,
+A.5.36,si,implementado,Verificación periódica del cumplimiento,
+A.5.37,si,parcial,Procedimientos de operación en documentación,Manuales de operación cubiertos al 75 %
+A.6.1,si,implementado,Verificación de candidatos,
+A.6.2,si,implementado,Obligaciones de seguridad en el contrato,
+A.6.3,si,parcial,Plan de formación anual,Cobertura de formación del 82 %
+A.6.4,si,implementado,Respuesta ante incumplimientos,Reglamento interno de trabajo
+A.6.5,si,implementado,Obligaciones posteriores a la salida,
+A.6.6,si,implementado,Protección de información de clientes,
+A.6.7,si,planificado,Guía de trabajo remoto en elaboración (GUI-002),
+A.6.8,si,implementado,Canal único de reporte,
+A.7.1,si,implementado,Protección de las oficinas,
+A.7.2,si,implementado,Acceso por credencial,
+A.7.3,si,implementado,Áreas seguras en las instalaciones,
+A.7.4,si,implementado,Vigilancia y alarma,
+A.7.5,si,implementado,Incendio y fallos eléctricos,
+A.7.6,si,implementado,Sala de comunicaciones restringida,
+A.7.7,si,implementado,Reducir exposición de información,
+A.7.8,si,implementado,Ubicación segura de equipos,
+A.7.9,si,planificado,Pendiente de la guía de trabajo remoto,
+A.7.10,si,implementado,Soportes removibles cifrados,
+A.7.11,si,implementado,Respaldo eléctrico,
+A.7.12,si,implementado,Cableado protegido,
+A.7.13,si,implementado,Mantenimiento programado,
+A.7.14,si,implementado,Borrado seguro al dar de baja,
+A.8.1,si,implementado,Portátiles cifrados y administrados,
+A.8.2,si,implementado,Cuentas privilegiadas con MFA,
+A.8.3,si,implementado,Acceso por rol a datos de clientes,
+A.8.4,si,implementado,Repositorio con acceso restringido,
+A.8.5,si,implementado,MFA en accesos críticos,
+A.8.6,si,implementado,Evitar caídas por falta de capacidad,
+A.8.7,si,implementado,Riesgo de ransomware (RSK-001),
+A.8.8,si,implementado,Riesgo de vulnerabilidades (RSK-006),
+A.8.9,si,parcial,Línea base de configuración en la nube,Plantillas de infraestructura versionadas (70 %)
+A.8.10,si,no-implementado,Falta un proceso automático de eliminación,
+A.8.11,si,no-implementado,Aplica a entornos de prueba; sin herramienta,
+A.8.12,si,planificado,Evaluar una herramienta de prevención de fugas,
+A.8.13,si,implementado,Recuperación ante pérdida de datos,
+A.8.14,si,implementado,Servicios críticos en dos zonas,
+A.8.15,si,implementado,Trazabilidad de accesos y cambios,Registros centralizados con retención de 12 meses
+A.8.16,si,parcial,Alertas de seguridad en ampliación,Cobertura de monitoreo en 85 % de los servicios
+A.8.17,si,implementado,Registros comparables entre sistemas,
+A.8.18,no,n/a,,
+A.8.19,si,implementado,Control del software instalado,
+A.8.20,si,implementado,Protección del perímetro,Revisión trimestral de reglas de firewall
+A.8.21,si,implementado,Conectividad con acuerdos de nivel de servicio,Contratos de conectividad con SLA
+A.8.22,si,implementado,Separación de producción y administración,Diagrama de segmentación de red
+A.8.23,si,implementado,Reducir exposición a sitios maliciosos,
+A.8.24,si,implementado,Protección de datos en tránsito y reposo,
+A.8.25,si,implementado,Desarrollo propio de la plataforma,
+A.8.26,si,implementado,Requisitos de seguridad en las aplicaciones,
+A.8.27,si,parcial,Principios de arquitectura segura en borrador,Documento de principios de arquitectura v0.4
+A.8.28,si,implementado,Revisión de código obligatoria,
+A.8.29,si,implementado,Pruebas automáticas en cada cambio,
+A.8.30,no,n/a,El desarrollo de la plataforma no se externaliza,
+A.8.31,si,implementado,Entornos separados,
+A.8.32,si,implementado,Cambios controlados en producción,
+A.8.33,si,implementado,Evitar datos reales en pruebas,
+A.8.34,si,implementado,Pruebas de auditoría sin afectar producción,Procedimiento de ventana de pruebas con aprobación previa
