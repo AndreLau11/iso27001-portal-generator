@@ -1,0 +1,94 @@
+id,name
+5.1,Políticas de seguridad de la información
+5.2,Roles y responsabilidades de seguridad de la información
+5.3,Segregación de funciones
+5.4,Responsabilidades de la dirección
+5.5,Contacto con las autoridades
+5.6,Contacto con grupos de interés especial
+5.7,Inteligencia de amenazas
+5.8,Seguridad de la información en la gestión de proyectos
+5.9,Inventario de información y otros activos asociados
+5.10,Uso aceptable de la información y otros activos asociados
+5.11,Devolución de activos
+5.12,Clasificación de la información
+5.13,Etiquetado de la información
+5.14,Transferencia de información
+5.15,Control de acceso
+5.16,Gestión de identidades
+5.17,Información de autenticación
+5.18,Derechos de acceso
+5.19,Seguridad de la información en las relaciones con proveedores
+5.20,Abordar la seguridad de la información en los acuerdos con proveedores
+5.21,Gestión de la seguridad de la información en la cadena de suministro de TIC
+5.22,"Seguimiento, revisión y gestión de cambios de los servicios de proveedores"
+5.23,Seguridad de la información para el uso de servicios en la nube
+5.24,Planificación y preparación de la gestión de incidentes de seguridad de la información
+5.25,Evaluación y decisión sobre eventos de seguridad de la información
+5.26,Respuesta a incidentes de seguridad de la información
+5.27,Aprendizaje de los incidentes de seguridad de la información
+5.28,Recopilación de evidencias
+5.29,Seguridad de la información durante una interrupción
+5.30,Preparación de las TIC para la continuidad del negocio
+5.31,"Requisitos legales, estatutarios, reglamentarios y contractuales"
+5.32,Derechos de propiedad intelectual
+5.33,Protección de registros
+5.34,Privacidad y protección de datos personales
+5.35,Revisión independiente de la seguridad de la información
+5.36,"Cumplimiento de políticas, reglas y normas de seguridad de la información"
+5.37,Procedimientos operativos documentados
+6.1,Selección de candidatos
+6.2,Términos y condiciones del empleo
+6.3,"Concienciación, educación y formación en seguridad de la información"
+6.4,Proceso disciplinario
+6.5,Responsabilidades tras la terminación o cambio de empleo
+6.6,Acuerdos de confidencialidad o no divulgación
+6.7,Trabajo remoto
+6.8,Notificación de eventos de seguridad de la información
+7.1,Perímetros de seguridad física
+7.2,Controles físicos de entrada
+7.3,"Seguridad de oficinas, despachos e instalaciones"
+7.4,Supervisión de la seguridad física
+7.5,Protección contra amenazas físicas y ambientales
+7.6,Trabajo en áreas seguras
+7.7,Puesto de trabajo despejado y pantalla limpia
+7.8,Emplazamiento y protección de equipos
+7.9,Seguridad de los activos fuera de las instalaciones
+7.10,Soportes de almacenamiento
+7.11,Servicios de apoyo
+7.12,Seguridad del cableado
+7.13,Mantenimiento de los equipos
+7.14,Eliminación o reutilización segura de equipos
+8.1,Dispositivos de punto final de usuario
+8.2,Derechos de acceso privilegiado
+8.3,Restricción del acceso a la información
+8.4,Acceso al código fuente
+8.5,Autenticación segura
+8.6,Gestión de la capacidad
+8.7,Protección contra el malware
+8.8,Gestión de las vulnerabilidades técnicas
+8.9,Gestión de la configuración
+8.10,Eliminación de la información
+8.11,Enmascaramiento de datos
+8.12,Prevención de fugas de datos
+8.13,Copias de seguridad de la información
+8.14,Redundancia de los recursos de tratamiento de la información
+8.15,Registro de eventos
+8.16,Actividades de seguimiento
+8.17,Sincronización del reloj
+8.18,Uso de programas de utilidad privilegiados
+8.19,Instalación de software en sistemas operativos
+8.20,Seguridad de redes
+8.21,Seguridad de los servicios de red
+8.22,Segregación de redes
+8.23,Filtrado web
+8.24,Uso de criptografía
+8.25,Ciclo de vida de desarrollo seguro
+8.26,Requisitos de seguridad de las aplicaciones
+8.27,Arquitectura de sistemas seguros y principios de ingeniería
+8.28,Codificación segura
+8.29,Pruebas de seguridad en desarrollo y aceptación
+8.30,Desarrollo externalizado
+8.31,"Separación de los entornos de desarrollo, prueba y producción"
+8.32,Gestión de cambios
+8.33,Información de prueba
+8.34,Protección de los sistemas de información durante las pruebas de auditoría
